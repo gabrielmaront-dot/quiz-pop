@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Pop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Elementos decorativos flutuantes -->
+    <div class="floating-emoji emoji-1">🎮</div>
+    <div class="floating-emoji emoji-2">⭐</div>
+    <div class="floating-emoji emoji-3">🎯</div>
+    <div class="floating-emoji emoji-4">💫</div>
+    <div class="floating-emoji emoji-5">🎨</div>
+    <div class="floating-emoji emoji-6">🌟</div>
+
+    <div class="quiz-container">
+        <div class="title-wrapper">
+            <h1 class="quiz-title">
+                <span class="title-char">Q</span>
+                <span class="title-char">U</span>
+                <span class="title-char">I</span>
+                <span class="title-char">Z</span>
+                <span class="title-space"> </span>
+                <span class="title-char">P</span>
+                <span class="title-char">O</span>
+                <span class="title-char">P</span>
+                <span class="sparkle">✨</span>
+            </h1>
+        </div>
+        
+        <div class="game-controls">
+            <div class="control-group">
+                <label class="control-label">
+                    <input type="checkbox" id="hard-mode" class="control-checkbox">
+                    <span>⏱️ Modo Difícil</span>
+                </label>
+            </div>
+            <div class="control-group">
+                <label class="control-label">
+                    <select id="category-filter" class="control-select">
+                        <option value="all">Todas as Categorias</option>
+                    </select>
+                </label>
+            </div>
+            <div class="control-group">
+                <label class="control-label">
+                    <input type="checkbox" id="sound-toggle" class="control-checkbox" checked>
+                    <span>🔊 Sons</span>
+                </label>
+            </div>
+        </div>
+
+        <div class="scores">
+            <div class="score-item score-fire">
+                <span class="score-emoji">🔥</span>
+                <div class="score-content">
+                    <span class="score-label">Streak Atual</span>
+                    <span class="score-number" id="current-streak">0</span>
+                </div>
+            </div>
+            <div class="score-item score-trophy">
+                <span class="score-emoji">🏆</span>
+                <div class="score-content">
+                    <span class="score-label">Recorde</span>
+                    <span class="score-number" id="high-score">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="progress-container" class="progress-container">
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+            <span id="progress-text">Pergunta 0 de 56</span>
+        </div>
+
+        <div id="timer-container" class="timer-container hidden">
+            <div class="timer-circle">
+                <svg class="timer-svg" viewBox="0 0 100 100">
+                    <circle class="timer-bg" cx="50" cy="50" r="45"></circle>
+                    <circle id="timer-progress" class="timer-progress" cx="50" cy="50" r="45"></circle>
+                </svg>
+                <span id="timer-text" class="timer-text">30</span>
+            </div>
+        </div>
+
+        <div id="question-container" class="question-box">
+            <div class="question-decoration">💭</div>
+            <p id="question-text">Aperte em Iniciar para começar a diversão! 🎉</p>
+            <div class="question-decoration">💭</div>
+        </div>
+
+        <div id="answers-container" class="answers-grid"></div>
+
+        <button id="start-button" class="start-button">
+            <span class="button-emoji">🚀</span>
+            <span class="button-text">INICIAR</span>
+            <span class="button-sparkles">✨</span>
+        </button>
+
+        <div id="feedback" class="feedback"></div>
+    </div>
+
+    <!-- Tela de Comemoração -->
+    <div id="celebration-screen" class="celebration-screen hidden">
+        <div class="celebration-content">
+            <div class="celebration-title">
+                <span class="celeb-char">P</span>
+                <span class="celeb-char">A</span>
+                <span class="celeb-char">R</span>
+                <span class="celeb-char">A</span>
+                <span class="celeb-char">B</span>
+                <span class="celeb-char">É</span>
+                <span class="celeb-char">N</span>
+                <span class="celeb-char">S</span>
+                <span class="celeb-char">!</span>
+            </div>
+            
+            <div class="celebration-emoji">🎉</div>
+            
+            <div class="final-stats">
+                <div class="stat-card">
+                    <div class="stat-emoji">🔥</div>
+                    <div class="stat-label">Streak Final</div>
+                    <div class="stat-value" id="final-streak">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-emoji">🏆</div>
+                    <div class="stat-label">Seu Recorde</div>
+                    <div class="stat-value" id="final-record">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-emoji">✅</div>
+                    <div class="stat-label">Perguntas</div>
+                    <div class="stat-value" id="total-questions">32</div>
+                </div>
+            </div>
+
+            <div class="celebration-message" id="celebration-message">
+                Você completou todas as perguntas! 🎊
+            </div>
+
+            <button id="restart-button" class="restart-button">
+                <span class="restart-emoji">🔄</span>
+                <span class="restart-text">JOGAR NOVAMENTE</span>
+                <span class="restart-sparkles">✨</span>
+            </button>
+        </div>
+        
+        <!-- Confetes animados -->
+        <div class="confetti-container">
+            <div class="confetti confetti-1">🎊</div>
+            <div class="confetti confetti-2">🎉</div>
+            <div class="confetti confetti-3">🎈</div>
+            <div class="confetti confetti-4">⭐</div>
+            <div class="confetti confetti-5">🌟</div>
+            <div class="confetti confetti-6">💫</div>
+            <div class="confetti confetti-7">🎊</div>
+            <div class="confetti confetti-8">🎉</div>
+            <div class="confetti confetti-9">🎈</div>
+            <div class="confetti confetti-10">⭐</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

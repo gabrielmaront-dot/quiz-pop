@@ -1,0 +1,1102 @@
+[
+  {
+    "id": 601,
+    "pergunta": "Qual franquia de jogos de luta popularizou o uso de combos complexos de vários hits?",
+    "opcoes": {
+      "a": "The King of Fighters",
+      "b": "Mortal Kombat",
+      "c": "Street Fighter",
+      "d": "Killer Instinct"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 602,
+    "pergunta": "Qual jogo de luta é conhecido pelo seu sistema de 'Fatalities' e violência gráfica?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Soulcalibur",
+      "c": "Mortal Kombat",
+      "d": "Street Fighter"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 603,
+    "pergunta": "Em Street Fighter, qual é o nome do golpe especial de Ryu e Ken (bola de fogo)?",
+    "opcoes": {
+      "a": "Shoryuken",
+      "b": "Tatsumaki Senpukyaku",
+      "c": "Hadouken",
+      "d": "Sonic Boom"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 604,
+    "pergunta": "Qual série de jogos de luta utiliza armas brancas como elemento central do combate?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Virtua Fighter",
+      "c": "Soulcalibur",
+      "d": "Dead or Alive"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 605,
+    "pergunta": "Qual jogo de luta foi um dos pioneiros no uso de gráficos poligonais (3D)?",
+    "opcoes": {
+      "a": "Street Fighter II",
+      "b": "Tekken",
+      "c": "Virtua Fighter",
+      "d": "Mortal Kombat 3"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 606,
+    "pergunta": "Em The King of Fighters, quantos personagens compõem uma equipe padrão?",
+    "opcoes": {
+      "a": "2",
+      "b": "3",
+      "c": "1",
+      "d": "4"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 607,
+    "pergunta": "Qual o nome do famoso uppercut com salto de Ryu e Ken em Street Fighter?",
+    "opcoes": {
+      "a": "Hadouken",
+      "b": "Tatsumaki",
+      "c": "Shoryuken",
+      "d": "Focus Attack"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 608,
+    "pergunta": "Em Tekken, qual o nome do torneio em que os lutadores competem?",
+    "opcoes": {
+      "a": "World Fighting Tournament",
+      "b": "King of the Iron Fist Tournament",
+      "c": "Ultimate Fighting Championship",
+      "d": "Street Fighter League"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 609,
+    "pergunta": "Qual jogo de luta é conhecido por ter um sistema de combate mais focado em 'grappling' (agarrar/luta de chão)?",
+    "opcoes": {
+      "a": "Dragon Ball FighterZ",
+      "b": "Soulcalibur",
+      "c": "Dead or Alive",
+      "d": "Virtua Fighter"
+    },
+    "resposta_correta": "d"
+  },
+  {
+    "id": 610,
+    "pergunta": "Qual franquia da SNK é conhecida por ter personagens como Kyo Kusanagi e Iori Yagami?",
+    "opcoes": {
+      "a": "Samurai Shodown",
+      "b": "Fatal Fury",
+      "c": "The King of Fighters (KOF)",
+      "d": "Garou: Mark of the Wolves"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 611,
+    "pergunta": "Em Mortal Kombat, o que é um 'Brutality'?",
+    "opcoes": {
+      "a": "Um golpe especial",
+      "b": "Um finalizador rápido e violento",
+      "c": "Um movimento defensivo",
+      "d": "Um ataque de projétil"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 612,
+    "pergunta": "Qual jogo de luta tem um sistema de 'Parry' que permite anular o dano do ataque inimigo?",
+    "opcoes": {
+      "a": "Mortal Kombat",
+      "b": "Street Fighter III: 3rd Strike",
+      "c": "Tekken 7",
+      "d": "Dragon Ball FighterZ"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 613,
+    "pergunta": "Qual o nome do movimento de esmagamento de armadura em Tekken 7?",
+    "opcoes": {
+      "a": "Rage Art",
+      "b": "Power Crush",
+      "c": "Heat Dash",
+      "d": "Bound"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 614,
+    "pergunta": "Qual série de jogos de luta é desenvolvida pela Team Ninja e conhecida pela mecânica de 'Hold' (agarrar/reversão)?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Soulcalibur",
+      "c": "Dead or Alive (DOA)",
+      "d": "Guilty Gear"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 615,
+    "pergunta": "Em Street Fighter, qual personagem é famoso pelo golpe 'Sonic Boom'?",
+    "opcoes": {
+      "a": "E. Honda",
+      "b": "Guile",
+      "c": "Blanka",
+      "d": "Vega"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 616,
+    "pergunta": "Qual jogo de luta usa o sistema de combate 3x3 com assistências de personagens?",
+    "opcoes": {
+      "a": "Street Fighter V",
+      "b": "Tekken 8",
+      "c": "Marvel vs. Capcom / Dragon Ball FighterZ",
+      "d": "Mortal Kombat 1"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 617,
+    "pergunta": "Qual o nome do protagonista de Fatal Fury, que aparece em The King of Fighters?",
+    "opcoes": {
+      "a": "Ryo Sakazaki",
+      "b": "Haohmaru",
+      "c": "Terry Bogard",
+      "d": "Kyo Kusanagi"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 618,
+    "pergunta": "Em Mortal Kombat, quem é o deus do trovão protetor da Terra?",
+    "opcoes": {
+      "a": "Liu Kang",
+      "b": "Sub-Zero",
+      "c": "Raiden",
+      "d": "Shao Kahn"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 619,
+    "pergunta": "Qual jogo de luta é conhecido por seu sistema de 'Wall Carry' (combos que levam o inimigo até a parede)?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Tekken",
+      "c": "Mortal Kombat",
+      "d": "Killer Instinct"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 620,
+    "pergunta": "Qual série de jogos de luta é desenvolvida pela Arc System Works e conhecida por gráficos em cel-shading?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Soulcalibur",
+      "c": "Guilty Gear / BlazBlue",
+      "d": "Dead or Alive"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 621,
+    "pergunta": "Em Street Fighter, qual personagem se transforma em um gigante verde elétrico?",
+    "opcoes": {
+      "a": "Zangief",
+      "b": "Blanka",
+      "c": "Dhalsim",
+      "d": "Dee Jay"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 622,
+    "pergunta": "Em Mortal Kombat, o que é um 'Friendship'?",
+    "opcoes": {
+      "a": "Um finalizador violento",
+      "b": "Um movimento amigável no final da luta",
+      "c": "Um ataque de projétil",
+      "d": "Um golpe especial"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 623,
+    "pergunta": "Qual jogo de luta é conhecido pelo seu sistema de 'Tag-Team' (troca de personagens) em tempo real?",
+    "opcoes": {
+      "a": "Mortal Kombat X",
+      "b": "Street Fighter Alpha",
+      "c": "Tekken Tag Tournament",
+      "d": "Virtua Fighter 5"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 624,
+    "pergunta": "Em The King of Fighters, quem é o famoso líder da Equipe Japonesa?",
+    "opcoes": {
+      "a": "Goro Daimon",
+      "b": "Benimaru Nikaido",
+      "c": "Kyo Kusanagi",
+      "d": "Ryo Sakazaki"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 625,
+    "pergunta": "Qual série de jogos de luta utiliza o sistema de 'Ring Out' (sair da arena) como forma de derrota?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Dead or Alive",
+      "c": "Soulcalibur",
+      "d": "Street Fighter"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 626,
+    "pergunta": "Qual jogo de luta introduziu o conceito de 'Super Combo Gauge'?",
+    "opcoes": {
+      "a": "Mortal Kombat II",
+      "b": "Street Fighter Alpha",
+      "c": "Tekken 3",
+      "d": "The King of Fighters '95"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 627,
+    "pergunta": "Em Tekken, qual personagem é conhecido por seu 'Mishimia Fighting Style'?",
+    "opcoes": {
+      "a": "Paul Phoenix",
+      "b": "Jin Kazama / Kazuya Mishima",
+      "c": "King",
+      "d": "Eddy Gordo"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 628,
+    "pergunta": "Qual jogo de luta permite aos jogadores usar 'Transformações' que mudam drasticamente o moveset?",
+    "opcoes": {
+      "a": "Street Fighter V",
+      "b": "Mortal Kombat 11",
+      "c": "Dragon Ball FighterZ",
+      "d": "Tekken 7"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 629,
+    "pergunta": "Em Dead or Alive, qual o nome do sistema que permite reversões automáticas de golpes?",
+    "opcoes": {
+      "a": "Parry",
+      "b": "Hold System",
+      "c": "Block",
+      "d": "Stun"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 630,
+    "pergunta": "Qual franquia de jogos de luta é conhecida por seus personagens com design 'anime'?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Mortal Kombat",
+      "c": "Guilty Gear / BlazBlue",
+      "d": "Virtua Fighter"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 631,
+    "pergunta": "Em Mortal Kombat, quem é o ninja que usa gelo?",
+    "opcoes": {
+      "a": "Scorpion",
+      "b": "Reptile",
+      "c": "Sub-Zero",
+      "d": "Smoke"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 632,
+    "pergunta": "Em Street Fighter, o que é um 'V-Skill'?",
+    "opcoes": {
+      "a": "Um golpe especial forte",
+      "b": "Uma técnica única que carrega o V-Gauge",
+      "c": "Um ataque de projétil",
+      "d": "Um movimento defensivo"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 633,
+    "pergunta": "Qual jogo de luta é conhecido por ter um urso e um canguru como personagens?",
+    "opcoes": {
+      "a": "Mortal Kombat",
+      "b": "Tekken (Kuma e Roger)",
+      "c": "Street Fighter",
+      "d": "Killer Instinct"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 634,
+    "pergunta": "Qual o nome da série de jogos de luta da SNK que se passa no Japão feudal?",
+    "opcoes": {
+      "a": "The King of Fighters",
+      "b": "Fatal Fury",
+      "c": "Samurai Shodown",
+      "d": "Art of Fighting"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 635,
+    "pergunta": "Em Soulcalibur, qual o nome da espada maligna que corrompe seus usuários?",
+    "opcoes": {
+      "a": "Soul Blade",
+      "b": "Soul Edge",
+      "c": "Soul Calibur",
+      "d": "Soul Reaver"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 636,
+    "pergunta": "Qual jogo de luta foi o primeiro a usar o 'Drive System' (Drive Impact, Drive Rush) em sua jogabilidade?",
+    "opcoes": {
+      "a": "Tekken 7",
+      "b": "Mortal Kombat 11",
+      "c": "Street Fighter 6",
+      "d": "Guilty Gear Strive"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 637,
+    "pergunta": "Em Tekken, quem é o famoso lutador de capoeira?",
+    "opcoes": {
+      "a": "King",
+      "b": "Eddy Gordo",
+      "c": "Hwoarang",
+      "d": "Lei Wulong"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 638,
+    "pergunta": "Qual jogo de luta é conhecido por ter personagens da Marvel e da Capcom em um crossover?",
+    "opcoes": {
+      "a": "Capcom vs. SNK",
+      "b": "Marvel vs. Capcom",
+      "c": "Street Fighter X Tekken",
+      "d": "Injustice"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 639,
+    "pergunta": "Em Mortal Kombat, o que é um 'X-Ray' ou 'Krusching Blow'?",
+    "opcoes": {
+      "a": "Um movimento defensivo",
+      "b": "Um ataque devastador com visão de ossos quebrando",
+      "c": "Um item de cura",
+      "d": "Um ataque de projétil"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 640,
+    "pergunta": "Qual jogo de luta utiliza um sistema de 'Instinct Mode' (Modo Instinto) para bônus de combate?",
+    "opcoes": {
+      "a": "Tekken 7",
+      "b": "Killer Instinct",
+      "c": "Street Fighter V",
+      "d": "Dead or Alive 6"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 641,
+    "pergunta": "Em Street Fighter, quem é o vilão que usa uma garra afiada e máscara?",
+    "opcoes": {
+      "a": "M. Bison",
+      "b": "Sagat",
+      "c": "Vega",
+      "d": "Balrog"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 642,
+    "pergunta": "Qual jogo de luta introduziu o conceito de 'Max Mode' (Modo Maximização)?",
+    "opcoes": {
+      "a": "Fatal Fury",
+      "b": "The King of Fighters '97",
+      "c": "Art of Fighting",
+      "d": "Samurai Shodown"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 643,
+    "pergunta": "Em Tekken, qual é a principal unidade de medida para o dano?",
+    "opcoes": {
+      "a": "Life Points",
+      "b": "Hit Points (HP)",
+      "c": "Rage",
+      "d": "Health Bar"
+    },
+    "resposta_correta": "d"
+  },
+  {
+    "id": 644,
+    "pergunta": "Qual jogo de luta se passa no universo da DC Comics com heróis e vilões?",
+    "opcoes": {
+      "a": "Mortal Kombat vs. DC Universe",
+      "b": "Injustice: Gods Among Us",
+      "c": "Marvel vs. Capcom",
+      "d": "Killer Instinct"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 645,
+    "pergunta": "Em Soulcalibur, qual personagem usa uma espada gigante e é o 'herói' da franquia?",
+    "opcoes": {
+      "a": "Nightmare",
+      "b": "Mitsurugi",
+      "c": "Siegfried",
+      "d": "Ivy"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 646,
+    "pergunta": "Qual franquia de jogos de luta é conhecida por seu estilo gráfico 'Pixel Art' nostálgico?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Mortal Kombat 1",
+      "c": "The King of Fighters (anteriores)",
+      "d": "Street Fighter V"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 647,
+    "pergunta": "Em Mortal Kombat, quem é o ninja que usa fogo?",
+    "opcoes": {
+      "a": "Sub-Zero",
+      "b": "Scorpion",
+      "c": "Rain",
+      "d": "Smoke"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 648,
+    "pergunta": "Qual o nome do movimento de Street Fighter V que permite aos jogadores cancelar ataques em troca de barra de V-Gauge?",
+    "opcoes": {
+      "a": "EX Move",
+      "b": "V-Reversal",
+      "c": "Crush Counter",
+      "d": "V-Trigger"
+    },
+    "resposta_correta": "d"
+  },
+  {
+    "id": 649,
+    "pergunta": "Em Tekken, qual personagem é famoso por seus '10 Hit Combos' pré-programados?",
+    "opcoes": {
+      "a": "Bryan Fury",
+      "b": "Hwoarang",
+      "c": "Law",
+      "d": "Todos os anteriores"
+    },
+    "resposta_correta": "d"
+  },
+  {
+    "id": 650,
+    "pergunta": "Qual jogo de luta é conhecido por seu sistema de 'Clash' (colisão de golpes) no universo DC?",
+    "opcoes": {
+      "a": "Mortal Kombat 11",
+      "b": "Injustice",
+      "c": "Tekken 7",
+      "d": "Street Fighter V"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 651,
+    "pergunta": "Em Street Fighter, quem é o mestre de Ryu e Ken?",
+    "opcoes": {
+      "a": "Gouken",
+      "b": "Chun-Li",
+      "c": "Sagat",
+      "d": "Akuma"
+    },
+    "resposta_correta": "a"
+  },
+  {
+    "id": 652,
+    "pergunta": "Qual franquia de jogos de luta utiliza o sistema de 'Rage Art' e 'Rage Drive'?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Mortal Kombat",
+      "c": "Tekken",
+      "d": "Guilty Gear"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 653,
+    "pergunta": "Em Mortal Kombat, qual personagem usa correntes e um anzol como arma?",
+    "opcoes": {
+      "a": "Sub-Zero",
+      "b": "Scorpion",
+      "c": "Ermac",
+      "d": "Reptile"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 654,
+    "pergunta": "Qual jogo de luta da SNK tem foco em combate lento e baseado em um medidor de 'Power'?",
+    "opcoes": {
+      "a": "The King of Fighters",
+      "b": "Fatal Fury",
+      "c": "Samurai Shodown",
+      "d": "Art of Fighting"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 655,
+    "pergunta": "Qual jogo de luta tem a mecânica de 'Heat' para combos agressivos?",
+    "opcoes": {
+      "a": "Street Fighter 6",
+      "b": "Tekken 8",
+      "c": "Mortal Kombat 1",
+      "d": "Guilty Gear Strive"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 656,
+    "pergunta": "Qual série de jogos de luta é conhecida por seus gráficos 2D de alta resolução e animações fluidas?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Mortal Kombat",
+      "c": "Guilty Gear / BlazBlue",
+      "d": "Virtua Fighter"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 657,
+    "pergunta": "Em Street Fighter, qual o nome do golpe de rodopio aéreo de Chun-Li?",
+    "opcoes": {
+      "a": "Kikoken",
+      "b": "Spinning Bird Kick",
+      "c": "Lightning Kick",
+      "d": "Hyakuretsukyaku"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 658,
+    "pergunta": "Qual jogo de luta tem um modo 'Krpyt' para desbloquear itens e lore?",
+    "opcoes": {
+      "a": "Tekken",
+      "b": "Mortal Kombat",
+      "c": "Soulcalibur",
+      "d": "Street Fighter"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 659,
+    "pergunta": "Em Tekken, qual personagem é um leopardo mascarado e lutador de Lucha Libre?",
+    "opcoes": {
+      "a": "Law",
+      "b": "King",
+      "c": "Yoshimitsu",
+      "d": "Jack"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 660,
+    "pergunta": "Qual jogo de luta da SNK foi o primeiro a permitir que os jogadores selecionassem equipes de três personagens?",
+    "opcoes": {
+      "a": "Fatal Fury",
+      "b": "Art of Fighting",
+      "c": "The King of Fighters '94",
+      "d": "Samurai Shodown"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 661,
+    "pergunta": "Em Soulcalibur, qual o nome da espada purificadora que protege o mundo?",
+    "opcoes": {
+      "a": "Soul Edge",
+      "b": "Soul Calibur",
+      "c": "Soul Reaver",
+      "d": "Soul Blade"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 662,
+    "pergunta": "Qual jogo de luta utiliza um sistema de 'Drive Gauge' com 6 barras para movimentos agressivos e defensivos?",
+    "opcoes": {
+      "a": "Tekken 8",
+      "b": "Street Fighter 6",
+      "c": "Guilty Gear Strive",
+      "d": "Mortal Kombat 1"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 663,
+    "pergunta": "Em Mortal Kombat, qual personagem usa a técnica de teletransporte e lança o grito 'Get over here!'?",
+    "opcoes": {
+      "a": "Raiden",
+      "b": "Sub-Zero",
+      "c": "Scorpion",
+      "d": "Liu Kang"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 664,
+    "pergunta": "Qual franquia de jogos de luta é conhecida por seus 'Endings' (finais) que se cruzam na história principal?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Tekken",
+      "c": "Mortal Kombat",
+      "d": "Dead or Alive"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 665,
+    "pergunta": "Qual jogo de luta é conhecido por seu sistema de 'Potemkin Buster' (agarrão) icônico?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Tekken",
+      "c": "Guilty Gear",
+      "d": "Mortal Kombat"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 666,
+    "pergunta": "Em Street Fighter, qual personagem é o vilão principal e líder da Shadaloo?",
+    "opcoes": {
+      "a": "Akuma",
+      "b": "Sagat",
+      "c": "M. Bison",
+      "d": "Gill"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 667,
+    "pergunta": "Qual jogo de luta introduziu o conceito de 'Custom Combos' (combos personalizados) no medidor?",
+    "opcoes": {
+      "a": "Street Fighter II",
+      "b": "Street Fighter Alpha 2",
+      "c": "Tekken 3",
+      "d": "Mortal Kombat 3"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 668,
+    "pergunta": "Em Tekken, qual é a principal motivação de Heihachi Mishima?",
+    "opcoes": {
+      "a": "Ganhar dinheiro",
+      "b": "Conquistar o mundo",
+      "c": "Jogar seu filho (e neto) de um penhasco",
+      "d": "Achar sua esposa"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 669,
+    "pergunta": "Qual jogo de luta da SNK tem a mecânica de 'Rage Gauge' (medidor de raiva) que aumenta o dano?",
+    "opcoes": {
+      "a": "The King of Fighters",
+      "b": "Art of Fighting",
+      "c": "Samurai Shodown",
+      "d": "Fatal Fury"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 670,
+    "pergunta": "Em Dead or Alive, qual o nome do sistema de fases com múltiplos níveis e 'Danger Zones'?",
+    "opcoes": {
+      "a": "Arena Break",
+      "b": "Multi-Tier Stages",
+      "c": "Ring Out",
+      "d": "Hold System"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 671,
+    "pergunta": "Em Mortal Kombat, qual personagem é um monge Shaolin que usa um chapéu de lâmina?",
+    "opcoes": {
+      "a": "Kung Lao",
+      "b": "Liu Kang",
+      "c": "Raiden",
+      "d": "Jax"
+    },
+    "resposta_correta": "a"
+  },
+  {
+    "id": 672,
+    "pergunta": "Qual jogo de luta é conhecido por seu sistema de 'Roman Cancel' para estender combos?",
+    "opcoes": {
+      "a": "Street Fighter V",
+      "b": "Tekken 7",
+      "c": "Guilty Gear",
+      "d": "Mortal Kombat 11"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 673,
+    "pergunta": "Em Tekken, qual o nome do principal antagonista da franquia?",
+    "opcoes": {
+      "a": "Yoshimitsu",
+      "b": "Jin Kazama",
+      "c": "Heihachi Mishima",
+      "d": "Kazuya Mishima"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 674,
+    "pergunta": "Qual jogo de luta permite aos jogadores usar 'Assistência' de personagens chamados 'Kameos'?",
+    "opcoes": {
+      "a": "Tekken 8",
+      "b": "Street Fighter 6",
+      "c": "Mortal Kombat 1",
+      "d": "Dragon Ball FighterZ"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 675,
+    "pergunta": "Qual franquia de jogos de luta popularizou o combate em 3D, mas com foco em movimentos laterais (Side-stepping)?",
+    "opcoes": {
+      "a": "Virtua Fighter",
+      "b": "Soulcalibur",
+      "c": "Tekken",
+      "d": "Dead or Alive"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 676,
+    "pergunta": "Em Street Fighter, qual personagem é famoso pelo seu 'Spinning Piledriver' (agarrão aéreo)?",
+    "opcoes": {
+      "a": "E. Honda",
+      "b": "Zangief",
+      "c": "Dhalsim",
+      "d": "Balrog"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 677,
+    "pergunta": "Em Mortal Kombat, o que é um 'Mercy'?",
+    "opcoes": {
+      "a": "Um golpe finalizador",
+      "b": "Um movimento que revive o oponente com pouca vida",
+      "c": "Uma animação de vitória",
+      "d": "Um ataque de projétil"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 678,
+    "pergunta": "Qual jogo de luta introduziu o sistema de 'Crush Counter' (Contra-Ataque de Esmagamento)?",
+    "opcoes": {
+      "a": "Tekken 7",
+      "b": "Street Fighter V",
+      "c": "Mortal Kombat 11",
+      "d": "Guilty Gear Strive"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 679,
+    "pergunta": "Em Tekken, quem é o famoso lutador que usa um machado e é um ninja/robô?",
+    "opcoes": {
+      "a": "King",
+      "b": "Raven",
+      "c": "Yoshimitsu",
+      "d": "Gigas"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 680,
+    "pergunta": "Qual série de jogos de luta é conhecida por ter uma alta velocidade de jogo e uso de combos aéreos?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Tekken",
+      "c": "Killer Instinct / Dragon Ball FighterZ",
+      "d": "Virtua Fighter"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 681,
+    "pergunta": "Em Soulcalibur, qual personagem é uma guerreira oriental que usa um bastão?",
+    "opcoes": {
+      "a": "Ivy",
+      "b": "Kilik",
+      "c": "Taki",
+      "d": "Xianghua"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 682,
+    "pergunta": "Qual jogo de luta permite aos jogadores usar a barra de 'Ki' para aumentar o poder de seus ataques?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Tekken",
+      "c": "Dragon Ball FighterZ",
+      "d": "Injustice"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 683,
+    "pergunta": "Em Mortal Kombat, quem é o ninja que usa fumaça e invisibilidade?",
+    "opcoes": {
+      "a": "Rain",
+      "b": "Noob Saibot",
+      "c": "Smoke",
+      "d": "Ermac"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 684,
+    "pergunta": "Qual o nome da franquia da Capcom que utiliza o sistema de combate 3x3 e assistências?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Capcom vs. SNK",
+      "c": "Marvel vs. Capcom",
+      "d": "Darkstalkers"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 685,
+    "pergunta": "Em Tekken, qual o nome da forma demoníaca de Kazuya e Jin?",
+    "opcoes": {
+      "a": "Devil Gene",
+      "b": "Rage Art",
+      "c": "Power Crush",
+      "d": "Mishima Curse"
+    },
+    "resposta_correta": "a"
+  },
+  {
+    "id": 686,
+    "pergunta": "Qual jogo de luta utiliza o sistema de 'Drive Parry' para recuperar Drive Gauge e vida temporária?",
+    "opcoes": {
+      "a": "Tekken 8",
+      "b": "Street Fighter 6",
+      "c": "Mortal Kombat 1",
+      "d": "Guilty Gear Strive"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 687,
+    "pergunta": "Em The King of Fighters, quem é o famoso mestre de Karatê Kyokugenryu?",
+    "opcoes": {
+      "a": "Kyo Kusanagi",
+      "b": "Iori Yagami",
+      "c": "Ryo Sakazaki",
+      "d": "Terry Bogard"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 688,
+    "pergunta": "Qual jogo de luta é conhecido por ter 'C-C-C-C-Combo Breaker!' em sua jogabilidade?",
+    "opcoes": {
+      "a": "Mortal Kombat",
+      "b": "Tekken",
+      "c": "Killer Instinct",
+      "d": "Street Fighter"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 689,
+    "pergunta": "Em Dead or Alive, qual personagem é conhecido por seu estilo de luta 'Jeet Kune Do'?",
+    "opcoes": {
+      "a": "Hayabusa",
+      "b": "Jann Lee",
+      "c": "Kasumi",
+      "d": "Tina"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 690,
+    "pergunta": "Qual franquia de jogos de luta é conhecida por seus diálogos pré-luta exclusivos entre personagens?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Tekken",
+      "c": "Mortal Kombat / Injustice",
+      "d": "Soulcalibur"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 691,
+    "pergunta": "Em Street Fighter, quem é o lutador de Muay Thai com uma cicatriz no peito?",
+    "opcoes": {
+      "a": "Balrog",
+      "b": "Sagat",
+      "c": "E. Honda",
+      "d": "Adon"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 692,
+    "pergunta": "Qual jogo de luta introduziu o conceito de 'Drive Impact' para absorver hits e contra-atacar?",
+    "opcoes": {
+      "a": "Tekken 8",
+      "b": "Street Fighter 6",
+      "c": "Mortal Kombat 1",
+      "d": "Guilty Gear Strive"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 693,
+    "pergunta": "Em Tekken, qual personagem é um lutador de wrestling (Lucha Libre) que usa uma máscara de leopardo?",
+    "opcoes": {
+      "a": "Craig Marduk",
+      "b": "King",
+      "c": "Armor King",
+      "d": "Ambos B e C"
+    },
+    "resposta_correta": "d"
+  },
+  {
+    "id": 694,
+    "pergunta": "Qual jogo de luta é conhecido por seu sistema de 'Awakening' (Despertar) para aumentar os atributos no final da luta?",
+    "opcoes": {
+      "a": "Street Fighter V",
+      "b": "Mortal Kombat 11",
+      "c": "Dragon Ball FighterZ / Guilty Gear",
+      "d": "Tekken 7"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 695,
+    "pergunta": "Em Soulcalibur, qual personagem é o vilão que possui a Soul Edge e tem um braço demoníaco?",
+    "opcoes": {
+      "a": "Ivy",
+      "b": "Siegfried",
+      "c": "Nightmare",
+      "d": "Astaroth"
+    },
+    "resposta_correta": "c"
+  },
+  {
+    "id": 696,
+    "pergunta": "Qual franquia de jogos de luta popularizou o uso de sprites digitalizados de atores reais?",
+    "opcoes": {
+      "a": "Street Fighter",
+      "b": "Mortal Kombat",
+      "c": "Tekken",
+      "d": "Killer Instinct"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 697,
+    "pergunta": "Em Street Fighter, qual o nome do golpe especial de E. Honda (série de socos rápidos)?",
+    "opcoes": {
+      "a": "Hundred Hand Slap",
+      "b": "Super Zutsuki",
+      "c": "Oicho Throw",
+      "d": "Sumo Splash"
+    },
+    "resposta_correta": "a"
+  },
+  {
+    "id": 698,
+    "pergunta": "Em The King of Fighters, quem é a icônica lutadora de roupas vermelhas e artes marciais chinesas?",
+    "opcoes": {
+      "a": "Mai Shiranui",
+      "b": "Yuri Sakazaki",
+      "c": "Athena Asamiya",
+      "d": "King"
+    },
+    "resposta_correta": "a"
+  },
+  {
+    "id": 699,
+    "pergunta": "Em Tekken, qual o nome do sistema que permite revidar um golpe em 3D (agarrar/parry)?",
+    "opcoes": {
+      "a": "Parry",
+      "b": "Reversal / Catch",
+      "c": "Sidestep",
+      "d": "Rage Art"
+    },
+    "resposta_correta": "b"
+  },
+  {
+    "id": 700,
+    "pergunta": "Qual jogo de luta tem um sistema de 'Meters' (medidores) de barra de ataque e barra de defesa?",
+    "opcoes": {
+      "a": "Tekken 7",
+      "b": "Street Fighter 6",
+      "c": "Guilty Gear Strive",
+      "d": "Mortal Kombat 11"
+    },
+    "resposta_correta": "d"
+  }
+]
